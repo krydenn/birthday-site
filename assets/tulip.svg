@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 200" role="img" aria-labelledby="tulipTitle">
+  <title id="tulipTitle">Tulip</title>
+  <desc>An original illustrated pink tulip, drawn for this birthday website.</desc>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M61 193 C58 164 64 132 60 92" fill="none" stroke="#5d2a41" stroke-width="8.5"/>
+    <path d="M61 193 C58 164 64 132 60 92" fill="none" stroke="#69a17a" stroke-width="5.2"/>
+    <path d="M60 172 C37 164 24 145 22 119 C41 127 55 143 61 163 Z" fill="#6fa981" stroke="#5d2a41" stroke-width="2.2"/>
+    <path d="M61 184 C82 179 97 162 102 139 C81 144 67 158 61 174 Z" fill="#5b9672" stroke="#5d2a41" stroke-width="2.2"/>
+    <path d="M60 12 C73 25 77 53 67 83 C64 90 56 90 53 83 C43 53 47 25 60 12 Z" fill="#ef5f93" stroke="#5d2a41" stroke-width="2.2"/>
+    <path d="M52 29 C37 19 20 33 24 55 C27 71 40 83 54 87 C57 68 57 47 52 29 Z" fill="#ff8eb7" stroke="#5d2a41" stroke-width="2.2"/>
+    <path d="M68 29 C83 19 100 33 96 55 C93 71 80 83 66 87 C63 68 63 47 68 29 Z" fill="#ff9dc1" stroke="#5d2a41" stroke-width="2.2"/>
+    <path d="M60 29 C70 43 73 67 65 86 C62 91 58 91 55 86 C47 67 50 43 60 29 Z" fill="#ffc0d8" stroke="#5d2a41" stroke-width="2.2"/>
+    <path d="M44 40 C39 48 38 58 41 67 C42 69 45 68 44 66 C42 58 43 49 47 42 C48 39 46 38 44 40 Z" fill="#fff" opacity=".45"/>
+    <path d="M60 40 C65 48 66 59 63 69" fill="none" stroke="#fff" stroke-width="3" opacity=".35"/>
+  </g>
+</svg>

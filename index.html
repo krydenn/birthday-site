@@ -1,0 +1,1088 @@
+<!DOCTYPE html>
+<html lang="en" class="is-locked">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Happy Birthday, [Her Name] ♡</title>
+  <meta name="description" content="[A tiny description for the link preview — something sweet about her birthday.]">
+  <meta name="theme-color" content="#ffd7e5">
+  <meta name="color-scheme" content="light">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Happy Birthday, [Her Name] ♡">
+  <meta property="og:description" content="A little birthday surprise, made with tulips, kitty and a whole lot of love.">
+  <meta property="og:image" content="assets/social-card.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <script>
+    // Only preload fonts over http(s). Browsers block file:// font preloads
+    // with crossorigin, which would fill the console with CORS errors when
+    // you double-click index.html to preview it on your computer.
+    document.documentElement.classList.add('js');
+    try {
+      if (window.localStorage.getItem('tulip-birthday-motion') === 'off') {
+        document.documentElement.classList.add('motion-off');
+      }
+    } catch (error) { /* private mode — motion simply stays on */ }
+    if (location.protocol === 'http:' || location.protocol === 'https:') {
+      ['playfair-normal-latin.woff2', 'caveat-normal-latin.woff2', 'quicksand-normal-latin.woff2'].forEach(function (file) {
+        var preload = document.createElement('link');
+        preload.rel = 'preload';
+        preload.href = 'assets/fonts/' + file;
+        preload.as = 'font';
+        preload.type = 'font/woff2';
+        preload.crossOrigin = 'anonymous';
+        document.head.appendChild(preload);
+      });
+    }
+  </script>
+  <link rel="stylesheet" href="assets/fonts/fonts.css?v=4">
+  <link rel="stylesheet" href="css/style.css?v=4">
+  <noscript>
+    <style>
+      .gate { display: none !important; }
+      html.is-locked, html.is-locked body { overflow: auto !important; height: auto !important; }
+      .site { opacity: 1 !important; visibility: visible !important; }
+      .reveal { opacity: 1 !important; transform: none !important; }
+      .hero__eyebrow, .hero__script, .hero__name, .hero__sub { opacity: 1 !important; }
+    </style>
+  </noscript>
+</head>
+<body>
+  <!-- ═══════════════════════════════════════════════════════════════
+
+       ═══════════════════════════════════════════════════════════════ -->
+  <svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="gDress" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#ffa9c9"/>
+        <stop offset="1" stop-color="#f66c9d"/>
+      </linearGradient>
+      <linearGradient id="gBow" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#ffa3c3"/>
+        <stop offset="1" stop-color="#ef4b83"/>
+      </linearGradient>
+
+      <!-- Original tulip illustration. Colors can be changed with CSS variables:
+           --tulip-left, --tulip-right, --tulip-front, --tulip-back,
+           --tulip-stem, --tulip-leaf-1, --tulip-leaf-2 -->
+      <g id="tulip-art" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M61 193 C58 164 64 132 60 92" fill="none" stroke="var(--tulip-line, #5d2a41)" stroke-width="8.5"/>
+        <path d="M61 193 C58 164 64 132 60 92" fill="none" stroke="var(--tulip-stem, #69a17a)" stroke-width="5.2"/>
+        <path d="M60 172 C37 164 24 145 22 119 C41 127 55 143 61 163 Z" fill="var(--tulip-leaf-1, #6fa981)" stroke="var(--tulip-line, #5d2a41)" stroke-width="2.2"/>
+        <path d="M61 184 C82 179 97 162 102 139 C81 144 67 158 61 174 Z" fill="var(--tulip-leaf-2, #5b9672)" stroke="var(--tulip-line, #5d2a41)" stroke-width="2.2"/>
+        <path d="M60 12 C73 25 77 53 67 83 C64 90 56 90 53 83 C43 53 47 25 60 12 Z" fill="var(--tulip-back, #ef5f93)" stroke="var(--tulip-line, #5d2a41)" stroke-width="2.2"/>
+        <path d="M52 29 C37 19 20 33 24 55 C27 71 40 83 54 87 C57 68 57 47 52 29 Z" fill="var(--tulip-left, #ff8eb7)" stroke="var(--tulip-line, #5d2a41)" stroke-width="2.2"/>
+        <path d="M68 29 C83 19 100 33 96 55 C93 71 80 83 66 87 C63 68 63 47 68 29 Z" fill="var(--tulip-right, #ff9dc1)" stroke="var(--tulip-line, #5d2a41)" stroke-width="2.2"/>
+        <path d="M60 29 C70 43 73 67 65 86 C62 91 58 91 55 86 C47 67 50 43 60 29 Z" fill="var(--tulip-front, #ffc0d8)" stroke="var(--tulip-line, #5d2a41)" stroke-width="2.2"/>
+        <path d="M44 40 C39 48 38 58 41 67 C42 69 45 68 44 66 C42 58 43 49 47 42 C48 39 46 38 44 40 Z" fill="#fff" opacity=".45"/>
+        <path d="M60 40 C65 48 66 59 63 69" fill="none" stroke="#fff" stroke-width="3" opacity=".35"/>
+      </g>
+
+      <!-- Hello Kitty fan art (head) -->
+      <g id="kitty-head-art" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M43 63 C34 48 35 27 42 16 C50 9 74 27 89 45 Z" fill="#fffdfb" stroke="#4c2d3b" stroke-width="4.5"/>
+        <path d="M157 63 C166 48 165 27 158 16 C150 9 126 27 111 45 Z" fill="#fffdfb" stroke="#4c2d3b" stroke-width="4.5"/>
+        <path d="M49 50 C45 42 46 34 48 28 C55 27 65 36 74 44 Z" fill="#ffd1df" opacity=".8"/>
+        <path d="M151 50 C155 42 154 34 152 28 C145 27 135 36 126 44 Z" fill="#ffd1df" opacity=".8"/>
+        <ellipse cx="100" cy="86" rx="65" ry="55" fill="#fffdfb" stroke="#4c2d3b" stroke-width="4.5"/>
+        <g fill="none" stroke="#4c2d3b" stroke-width="3.4">
+          <path d="M56 74 L27 65"/>
+          <path d="M52 86 L22 85"/>
+          <path d="M56 97 L28 106"/>
+          <path d="M144 74 L173 65"/>
+          <path d="M148 86 L178 85"/>
+          <path d="M144 97 L172 106"/>
+        </g>
+        <ellipse cx="57" cy="102" rx="11" ry="6.5" fill="#ffbfd3" opacity=".75"/>
+        <ellipse cx="143" cy="102" rx="11" ry="6.5" fill="#ffbfd3" opacity=".75"/>
+        <ellipse cx="78" cy="87" rx="5.5" ry="9" fill="#3b2632"/>
+        <ellipse cx="122" cy="87" rx="5.5" ry="9" fill="#3b2632"/>
+        <circle cx="80" cy="83.5" r="1.7" fill="#fff" opacity=".9"/>
+        <circle cx="124" cy="83.5" r="1.7" fill="#fff" opacity=".9"/>
+        <ellipse cx="100" cy="99" rx="6.5" ry="4.7" fill="#ffcf63" stroke="#4c2d3b" stroke-width="2.4"/>
+        <g transform="translate(143 42) rotate(8)">
+          <path d="M-7 1 C-20 -13 -27 -17 -37 -18 C-43 -7 -41 8 -33 18 C-23 18 -14 11 -5 5 Z" fill="url(#gBow)" stroke="#bd2f61" stroke-width="3.5"/>
+          <path d="M7 1 C20 -13 27 -17 37 -18 C43 -7 41 8 33 18 C23 18 14 11 5 5 Z" fill="url(#gBow)" stroke="#bd2f61" stroke-width="3.5"/>
+          <path d="M-17 -4 C-22 -6 -27 -9 -31 -11" fill="none" stroke="#fff" stroke-width="3" opacity=".35"/>
+          <path d="M17 -4 C22 -6 27 -9 31 -11" fill="none" stroke="#fff" stroke-width="3" opacity=".35"/>
+          <circle cx="0" cy="2" r="8.5" fill="#ff8ab5" stroke="#bd2f61" stroke-width="3.5"/>
+          <circle cx="-2.5" cy="-1" r="2.5" fill="#fff" opacity=".45"/>
+        </g>
+      </g>
+
+      <!-- Hello Kitty fan art (full body) -->
+      <g id="kitty-full-art" stroke-linecap="round" stroke-linejoin="round">
+        <ellipse cx="110" cy="281" rx="57" ry="8" fill="#6d3550" opacity=".16"/>
+        <g stroke="#4c2d3b" stroke-width="4.5">
+          <ellipse cx="86" cy="268" rx="20" ry="11" fill="#fffdfb" transform="rotate(-5 86 268)"/>
+          <ellipse cx="134" cy="268" rx="20" ry="11" fill="#fffdfb" transform="rotate(5 134 268)"/>
+          <path d="M85 110 C77 134 68 174 63 218 C61 236 72 250 90 250 L130 250 C148 250 159 236 157 218 C152 174 143 134 135 110 Z" fill="url(#gDress)"/>
+          <path d="M66 231 C84 241 136 241 154 231 L157 239 C137 252 83 252 63 239 Z" fill="#fffdfb"/>
+          <path d="M94 142 C90 172 86 208 82 243" fill="none" stroke="#dd4f84" stroke-width="2.5" opacity=".3"/>
+          <path d="M126 142 C130 172 134 208 138 243" fill="none" stroke="#dd4f84" stroke-width="2.5" opacity=".3"/>
+        </g>
+        <path d="M110 189 C108 184 96 178 96 168 C96 160 107 158 110 166 C113 158 124 160 124 168 C124 178 112 184 110 189 Z" fill="#fffdfb" opacity=".95"/>
+        <g fill="#fffdfb" stroke="#4c2d3b" stroke-width="4.5">
+          <path d="M86 116 C70 122 59 142 54 162 C50 176 56 186 66 184 C77 181 78 166 86 150 C91 139 98 128 103 121 Z"/>
+          <path d="M86 116 C70 122 59 142 54 162 C50 176 56 186 66 184 C77 181 78 166 86 150 C91 139 98 128 103 121 Z" transform="translate(220 0) scale(-1 1)"/>
+        </g>
+        <g fill="#fffdfb" stroke="#4c2d3b" stroke-width="4">
+          <path d="M88 111 Q98 127 110 121 Q101 138 85 131 Q83 120 88 111 Z"/>
+          <path d="M132 111 Q122 127 110 121 Q119 138 135 131 Q137 120 132 111 Z"/>
+        </g>
+        <circle cx="110" cy="129" r="3.6" fill="#ff7fae" stroke="#4c2d3b" stroke-width="2.5"/>
+        <use href="#kitty-head-art" transform="translate(36 8) scale(.74)"/>
+      </g>
+
+      <!-- Small line icons -->
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+      <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
+      <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M20 12H5M11 6l-6 6 6 6"/></symbol>
+      <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></symbol>
+      <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20.3C10.8 19.2 3 14.4 3 8.8 3 5.9 5.2 4 7.8 4c1.7 0 3.2.8 4.2 2.2C13 4.8 14.5 4 16.2 4 18.8 4 21 5.9 21 8.8c0 5.6-7.8 10.4-9 11.5Z"/></symbol>
+      <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 2c.6 5 2.4 7.4 8 8-5.6.6-7.4 3-8 8-.6-5-2.4-7.4-8-8 5.6-.6 7.4-3 8-8Z"/></symbol>
+      <symbol id="i-expand" viewBox="0 0 24 24"><path d="M9 4H4v5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></symbol>
+      <symbol id="i-replay" viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.3-5.6M4 4v5h5"/></symbol>
+      <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5l10-2v13"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/></symbol>
+      <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.3 19 12 8 18.7Z"/></symbol>
+      <symbol id="i-pause" viewBox="0 0 24 24"><rect x="7" y="5.3" width="3.9" height="13.4" rx="1.2"/><rect x="13.1" y="5.3" width="3.9" height="13.4" rx="1.2"/></symbol>
+      <symbol id="i-stop" viewBox="0 0 24 24"><rect x="6.5" y="6.5" width="11" height="11" rx="1.6"/></symbol>
+      <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8h3l1.5-2.5h7L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1Z"/><circle cx="12" cy="13.5" r="3.5"/></symbol>
+    </defs>
+  </svg>
+
+  <!-- ═══════════════════════════════════════════════════════════════
+       OPENING GIFT  (tap to begin)
+       ═══════════════════════════════════════════════════════════════ -->
+  <div class="gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-title" aria-describedby="gate-note">
+    <div class="gate__bg" aria-hidden="true">
+      <span class="gate__sun"></span>
+      <svg class="gate__cloud gate__cloud--1" viewBox="0 0 200 100" aria-hidden="true">
+        <path d="M2 60 C2 35 23 20 47 25 C54 5 80 -2 99 16 C120 5 148 16 153 37 C178 34 194 48 194 65 C194 81 178 90 160 90 L29 90 C13 90 2 77 2 60 Z" fill="#fff9fb" stroke="#9a5b77" stroke-width="2.6" stroke-linejoin="round"/>
+        <path d="M29 90 C44 80 74 81 94 90 Z" fill="#ffd9e6" opacity=".55"/>
+        <path d="M46 47 C50 38 60 35 68 40 C76 34 87 38 89 47" fill="none" stroke="#c58aa1" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+      </svg>
+      <svg class="gate__cloud gate__cloud--2" viewBox="0 0 200 100" aria-hidden="true">
+        <path d="M2 60 C2 35 23 20 47 25 C54 5 80 -2 99 16 C120 5 148 16 153 37 C178 34 194 48 194 65 C194 81 178 90 160 90 L29 90 C13 90 2 77 2 60 Z" fill="#fff9fb" stroke="#9a5b77" stroke-width="2.6" stroke-linejoin="round"/>
+        <path d="M29 90 C44 80 74 81 94 90 Z" fill="#ffd9e6" opacity=".55"/>
+        <path d="M46 47 C50 38 60 35 68 40 C76 34 87 38 89 47" fill="none" stroke="#c58aa1" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+      </svg>
+      <svg class="gate__cloud gate__cloud--3" viewBox="0 0 200 100" aria-hidden="true">
+        <path d="M2 60 C2 35 23 20 47 25 C54 5 80 -2 99 16 C120 5 148 16 153 37 C178 34 194 48 194 65 C194 81 178 90 160 90 L29 90 C13 90 2 77 2 60 Z" fill="#fff9fb" stroke="#9a5b77" stroke-width="2.6" stroke-linejoin="round"/>
+        <path d="M29 90 C44 80 74 81 94 90 Z" fill="#ffd9e6" opacity=".55"/>
+        <path d="M46 47 C50 38 60 35 68 40 C76 34 87 38 89 47" fill="none" stroke="#c58aa1" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+      </svg>
+      <svg class="gate__spark gate__spark--1"><use href="#i-sparkle"/></svg>
+      <svg class="gate__spark gate__spark--2"><use href="#i-sparkle"/></svg>
+      <svg class="gate__spark gate__spark--3"><use href="#i-sparkle"/></svg>
+      <svg class="gate__spark gate__spark--4"><use href="#i-sparkle"/></svg>
+      <svg class="gate__hills" viewBox="0 0 430 260" preserveAspectRatio="xMidYMax slice">
+        <path d="M-20 132 C70 86 150 112 238 100 C320 89 378 112 450 86 L450 260 L-20 260 Z" fill="#c4e0bf" opacity=".72" stroke="#6f9c7c" stroke-width="2.4" stroke-linejoin="round"/>
+        <path d="M-20 178 C88 140 184 160 276 148 C344 139 396 156 450 138 L450 260 L-20 260 Z" fill="#a4cfa9" opacity=".86" stroke="#5b896a" stroke-width="2.4" stroke-linejoin="round"/>
+        <g opacity=".7">
+          <use href="#tulip-art" transform="translate(24 132) scale(.48)" style="--tulip-left:#ffb4d0;--tulip-right:#ffc3da;--tulip-front:#ffe1ed;--tulip-back:#ef7da5;--tulip-stem:#6fa17f;--tulip-leaf-1:#83b38f;--tulip-leaf-2:#6a9c7e"/>
+          <use href="#tulip-art" transform="translate(62 146) scale(.36)" style="--tulip-left:#ffc7dc;--tulip-right:#ffd5e5;--tulip-front:#fff0f5;--tulip-back:#f29abb;--tulip-stem:#6fa17f;--tulip-leaf-1:#83b38f;--tulip-leaf-2:#6a9c7e"/>
+          <use href="#tulip-art" transform="translate(342 130) scale(.5)" style="--tulip-left:#ffa9c9;--tulip-right:#ffbcd6;--tulip-front:#ffdcea;--tulip-back:#ee709d;--tulip-stem:#6fa17f;--tulip-leaf-1:#83b38f;--tulip-leaf-2:#6a9c7e"/>
+          <use href="#tulip-art" transform="translate(384 150) scale(.34)" style="--tulip-left:#ffc7dc;--tulip-right:#ffd5e5;--tulip-front:#fff0f5;--tulip-back:#f29abb;--tulip-stem:#6fa17f;--tulip-leaf-1:#83b38f;--tulip-leaf-2:#6a9c7e"/>
+        </g>
+      </svg>
+    </div>
+
+    <div class="gate__inner">
+      <p class="gate__brand">
+        <svg class="brand-mark" viewBox="0 0 120 200" aria-hidden="true"><use href="#tulip-art"/></svg>
+        <span>Róssely's birthday</span>
+      </p>
+      <p class="gate__kicker">Today is your day, Mi coshita</p>
+      <h2 class="gate__title" id="gate-title">A surprise<br><em>is waiting<br>for you</em></h2>
+
+      <div class="gate__stage">
+        <svg class="gate__tulip gate__tulip--left" viewBox="0 0 120 200" aria-hidden="true">
+          <use href="#tulip-art" style="--tulip-left:#ffa2c4;--tulip-right:#ffb6d1;--tulip-front:#ffd9e8;--tulip-back:#ee6f9d"/>
+        </svg>
+        <svg class="gate__tulip gate__tulip--right" viewBox="0 0 120 200" aria-hidden="true">
+          <use href="#tulip-art" style="--tulip-left:#ffc7dc;--tulip-right:#ffd6e5;--tulip-front:#fff0f5;--tulip-back:#f18db2"/>
+        </svg>
+        <svg class="gate__kitty" viewBox="0 0 200 160" aria-hidden="true">
+          <use href="#kitty-head-art"/>
+        </svg>
+
+        <button class="gift" id="openGift" type="button" aria-label="Tap to unwrap your birthday surprise">
+          <span class="gift__art" aria-hidden="true">
+            <span class="gift__lid"><span class="gift__bow"><i></i><i></i><b></b></span></span>
+            <span class="gift__box">
+              <span class="gift__dots"></span>
+              <span class="gift__ribbon"></span>
+            </span>
+            <span class="gift__tag">for you</span>
+          </span>
+          <span class="gift__label">Tap to unwrap <span class="gift__arrow"><svg class="icon"><use href="#i-arrow-right"/></svg></span></span>
+        </button>
+      </div>
+
+      <p class="gate__note" id="gate-note">[16/12/2026] &nbsp;·&nbsp; made with all my love</p>
+      <p class="gate__hint">(i made this music for you)</p>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════════════════
+       THE STORY SITE
+       ═══════════════════════════════════════════════════════════════ -->
+  <div class="site" id="site">
+    <a class="skip-link" href="#top">Skip to the birthday surprise</a>
+    <div class="progress" aria-hidden="true">
+      <span class="progress__bar" id="progressBar"></span>
+      <svg class="progress__petal" id="progressPetal" viewBox="0 0 24 24"><use href="#i-heart"/></svg>
+    </div>
+
+    <button class="sound" id="soundToggle" type="button" aria-label="Pause music" aria-pressed="true" title="Pause music">
+      <svg class="icon sound__note" aria-hidden="true"><use href="#i-music"/></svg>
+      <span class="sound__bars" aria-hidden="true"><i></i><i></i><i></i></span>
+    </button>
+
+    <button class="motion-toggle" id="motionToggle" type="button" aria-label="Turn animations off" aria-pressed="true" title="Turn animations off">
+      <svg class="icon icon--fill motion-toggle__icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sparkle"/></svg>
+    </button>
+
+    <div class="fx" id="fx" aria-hidden="true"></div>
+
+    <main>
+      <!-- ─────────────────────────── HERO ─────────────────────────── -->
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero__scene" aria-hidden="true">
+          <svg class="hero__svg" viewBox="0 0 430 900" preserveAspectRatio="xMidYMax slice" focusable="false">
+            <defs>
+              <linearGradient id="hSky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#ffd4e3"/>
+                <stop offset=".45" stop-color="#ffe8ed"/>
+                <stop offset=".7" stop-color="#fff5eb"/>
+                <stop offset="1" stop-color="#ffe6c9"/>
+              </linearGradient>
+              <radialGradient id="hSunGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0" stop-color="#fff8dd" stop-opacity=".98"/>
+                <stop offset=".35" stop-color="#ffe7c4" stop-opacity=".62"/>
+                <stop offset="1" stop-color="#ffd1d8" stop-opacity="0"/>
+              </radialGradient>
+              <linearGradient id="hCloud" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#ffffff" stop-opacity=".97"/>
+                <stop offset=".7" stop-color="#fff3f7" stop-opacity=".9"/>
+                <stop offset="1" stop-color="#ffd6e5" stop-opacity=".55"/>
+              </linearGradient>
+              <linearGradient id="hCloudPink" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#ffeef4" stop-opacity=".9"/>
+                <stop offset="1" stop-color="#ffc9dd" stop-opacity=".45"/>
+              </linearGradient>
+              <linearGradient id="hHillFar" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#f4bfd4"/>
+                <stop offset="1" stop-color="#e3a3c1"/>
+              </linearGradient>
+              <linearGradient id="hHillMid" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#b7dcb7"/>
+                <stop offset="1" stop-color="#87bd98"/>
+              </linearGradient>
+              <linearGradient id="hHillFront" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#92c99a"/>
+                <stop offset="1" stop-color="#6aa682"/>
+              </linearGradient>
+              <radialGradient id="hPond" cx="50%" cy="40%" r="65%">
+                <stop offset="0" stop-color="#fff4f8"/>
+                <stop offset=".55" stop-color="#ffdce9"/>
+                <stop offset="1" stop-color="#e3bfd7"/>
+              </radialGradient>
+              <linearGradient id="hBalloon" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#ffc1d8"/>
+                <stop offset="1" stop-color="#f46698"/>
+              </linearGradient>
+              <linearGradient id="hRoof" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#f6a1bf"/>
+                <stop offset="1" stop-color="#dd6f98"/>
+              </linearGradient>
+
+              <g id="hCloudShape" stroke="#9a5b77" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+                <path d="M0 56 C0 31 21 17 45 22 C52 2 78 -5 97 13 C118 2 146 13 151 34 C176 31 192 45 192 62 C192 78 176 87 158 87 L27 87 C11 87 0 74 0 56 Z" fill="url(#hCloud)"/>
+                <path d="M27 87 C42 77 72 78 92 87 Z" fill="#ffd6e4" opacity=".45" stroke="none"/>
+                <path d="M44 44 C48 35 58 32 66 37 C74 31 85 35 87 44" fill="none" stroke="#c58aa1" stroke-width="2" opacity=".7"/>
+              </g>
+              <g id="hPuff" stroke="#b77e96" stroke-width="1.8" stroke-linejoin="round">
+                <ellipse cx="0" cy="0" rx="48" ry="22" fill="url(#hCloudPink)"/>
+                <ellipse cx="-28" cy="-12" rx="28" ry="18" fill="url(#hCloudPink)"/>
+                <ellipse cx="14" cy="-18" rx="38" ry="24" fill="url(#hCloud)"/>
+              </g>
+              <g id="hTree" stroke="#456b50" stroke-width="2.2" stroke-linejoin="round">
+                <rect x="-3" y="-34" width="6" height="36" rx="3" fill="#7b6358"/>
+                <circle cx="-18" cy="-44" r="18" fill="#7cb18a"/>
+                <circle cx="18" cy="-46" r="19" fill="#639c78"/>
+                <circle cx="0" cy="-64" r="24" fill="#71a980"/>
+                <circle cx="-12" cy="-72" r="17" fill="#8cc09a"/>
+                <circle cx="20" cy="-68" r="16" fill="#7eb48b"/>
+                <path d="M-32 -52 C-30 -62 -21 -68 -11 -66" fill="none" stroke="#dff1d8" stroke-width="2" stroke-linecap="round" opacity=".65"/>
+              </g>
+              <g id="hCottage">
+                <rect x="43" y="-63" width="11" height="24" rx="2" fill="#f5c9bf" stroke="#723a55" stroke-width="2.4"/>
+                <path d="M47 -63 C55 -74 41 -80 50 -92 C56 -101 48 -105 52 -113" fill="none" stroke="#9a617a" stroke-width="2" stroke-linecap="round" opacity=".75"/>
+                <circle cx="55" cy="-121" r="5" fill="#fff8f2" stroke="#9a617a" stroke-width="1.6" opacity=".8"/>
+                <circle cx="67" cy="-131" r="3.5" fill="#fff8f2" stroke="#9a617a" stroke-width="1.4" opacity=".65"/>
+                <path d="M-8 -36 L32 -68 L72 -36 Z" fill="url(#hRoof)" stroke="#7a3954" stroke-width="2.6" stroke-linejoin="round"/>
+                <path d="M4 -38 C18 -41 26 -46 32 -52 M28 -38 C38 -44 43 -49 48 -55" fill="none" stroke="#b55a80" stroke-width="1.6" stroke-linecap="round" opacity=".55"/>
+                <rect x="0" y="-37" width="64" height="37" rx="2" fill="#fff5ea" stroke="#7a3954" stroke-width="2.4"/>
+                <rect x="9" y="-17" width="12" height="17" rx="2" fill="#f7a8b8" stroke="#7a3954" stroke-width="2"/>
+                <path d="M15 -1 V-8" fill="none" stroke="#7a3954" stroke-width="1.5" stroke-linecap="round"/>
+                <rect x="27" y="-29" width="14" height="14" rx="2" fill="#ffe0a1" stroke="#7a3954" stroke-width="2"/>
+                <path d="M34 -29v14M27 -22h14" stroke="#7a3954" stroke-width="1.6" opacity=".85"/>
+                <rect x="45" y="-29" width="14" height="14" rx="2" fill="#ffe0a1" stroke="#7a3954" stroke-width="2"/>
+                <path d="M52 -29v14M45 -22h14" stroke="#7a3954" stroke-width="1.6" opacity=".85"/>
+              </g>
+              <g id="hDaisy" stroke="#8f526a" stroke-width=".8" stroke-linejoin="round">
+                <path d="M0 0 V-11" fill="none" stroke="#4f8b63" stroke-width="1.8" stroke-linecap="round"/>
+                <circle cx="0" cy="-13" r="3" fill="#fff7d6"/>
+                <circle cx="-3.6" cy="-13.8" r="2.4" fill="#ffd0e0"/>
+                <circle cx="3.6" cy="-13.8" r="2.4" fill="#ffd0e0"/>
+                <circle cx="0" cy="-17.2" r="2.2" fill="#ffe5ee"/>
+                <circle cx="0" cy="-10.4" r="2.2" fill="#ffe5ee"/>
+              </g>
+            </defs>
+
+            <rect width="430" height="900" fill="url(#hSky)"/>
+
+            <!-- sky & sun -->
+            <g class="hero__layer hero__layer--sky" data-speed="0.015">
+              <circle cx="326" cy="222" r="178" fill="url(#hSunGlow)"/>
+              <g class="h-sun-rays" fill="none" stroke="#eab070" stroke-width="2.2" stroke-linecap="round" opacity=".75">
+                <circle cx="326" cy="222" r="70" stroke-dasharray="1 12"/>
+                <path d="M326 136 V122"/>
+                <path d="M392 222 H406"/>
+                <path d="M372 176 L382 166"/>
+                <path d="M280 176 L270 166"/>
+                <path d="M372 268 L382 278"/>
+                <path d="M280 268 L270 278"/>
+              </g>
+              <circle cx="326" cy="222" r="48" fill="#fff0c9" stroke="#e0a45f" stroke-width="2.4" opacity=".96"/>
+              <circle cx="326" cy="222" r="34" fill="none" stroke="#fffaf0" stroke-width="2" stroke-linecap="round" opacity=".55" stroke-dasharray="2 6"/>
+              <g fill="none" stroke="#d9a0b8" stroke-width="2.2" stroke-linecap="round" opacity=".8">
+                <path d="M84 318 v9 M79.5 322.5 h9"/>
+                <path d="M372 360 v10 M367 365 h10"/>
+                <path d="M372 438 v6 M369 441 h6"/>
+                <path d="M58 452 v8 M54 456 h8"/>
+              </g>
+            </g>
+
+            <!-- clouds, birds & floating heart balloon -->
+            <g class="hero__layer hero__layer--clouds" data-speed="0.045">
+              <g class="h-drift h-drift--a"><use href="#hCloudShape" transform="translate(22 92) scale(.78)" opacity=".82"/></g>
+              <g class="h-drift h-drift--b"><use href="#hCloudShape" transform="translate(286 50) scale(.52)" opacity=".68"/></g>
+              <g class="h-drift h-drift--c"><use href="#hCloudShape" transform="translate(-66 294) scale(1.06)" opacity=".9"/></g>
+              <g class="h-drift h-drift--b"><use href="#hCloudShape" transform="translate(246 328) scale(.8)" opacity=".7"/></g>
+              <g class="h-drift h-drift--a"><use href="#hPuff" transform="translate(98 436) scale(.72)" opacity=".6"/></g>
+              <g class="h-drift h-drift--c"><use href="#hPuff" transform="translate(362 408) scale(.55)" opacity=".46"/></g>
+
+              <g fill="none" stroke="#7d4c63" stroke-width="2.4" stroke-linecap="round" opacity=".8">
+                <path d="M288 420 q7 -8 14 0 q7 -8 14 0"/>
+                <path d="M323 401 q5 -6 10 0 q5 -6 10 0"/>
+                <path d="M307 446 q4 -5 8 0 q4 -5 8 0"/>
+              </g>
+
+              <g transform="translate(66 518)">
+                <g class="h-float">
+                  <path d="M0 0 C0 -20 -28 -20 -28 2 C-28 20 0 37 0 37 C0 37 28 20 28 2 C28 -20 0 -20 0 0 Z" fill="url(#hBalloon)" stroke="#813f58" stroke-width="2.4" stroke-linejoin="round"/>
+                  <path d="M-18 -2 C-16 -10 -8 -13 -3 -11" fill="none" stroke="#fff" stroke-width="3" opacity=".55" stroke-linecap="round"/>
+                  <path d="M0 37 C3 58 -6 70 0 92" fill="none" stroke="#9a5f76" stroke-width="1.6" opacity=".9" stroke-linecap="round"/>
+                  <path d="M-4 37 L4 37 L0 44 Z" fill="#f27fa9" stroke="#813f58" stroke-width="1.8" stroke-linejoin="round"/>
+                </g>
+              </g>
+            </g>
+
+            <!-- far hills, cottage, forest, meadow & pond -->
+            <g class="hero__layer hero__layer--land" data-speed="0.095">
+              <path d="M-20 610 C58 574 118 588 178 566 C238 544 296 570 450 538 L450 900 L-20 900 Z" fill="url(#hHillFar)" opacity=".84" stroke="#b66b86" stroke-width="2.4" stroke-linejoin="round"/>
+              <g transform="translate(362 557) scale(.42)"><use href="#hTree"/></g>
+              <g transform="translate(320 570) scale(.3)"><use href="#hTree"/></g>
+              <g transform="translate(86 594) scale(.68)"><use href="#hCottage"/></g>
+              <path d="M-20 646 C74 604 154 622 232 602 C302 584 366 608 450 584 L450 900 L-20 900 Z" fill="url(#hHillFar)" opacity=".55" stroke="#b66b86" stroke-width="2.2" stroke-linejoin="round"/>
+              <path d="M-20 742 C56 692 138 680 226 697 C306 712 370 682 450 662 L450 900 L-20 900 Z" fill="url(#hHillMid)" stroke="#477656" stroke-width="2.6" stroke-linejoin="round"/>
+              <path d="M-20 742 C56 692 138 680 226 697 C306 712 370 682 450 662" fill="none" stroke="#e4f3db" stroke-width="2" opacity=".3"/>
+
+              <g transform="translate(30 718) scale(.66)"><use href="#hTree"/></g>
+              <g transform="translate(376 705) scale(.62)"><use href="#hTree"/></g>
+              <g transform="translate(412 722) scale(.45)"><use href="#hTree"/></g>
+              <g transform="translate(176 704) scale(.36)"><use href="#hTree"/></g>
+
+              <!-- hand-drawn grass tufts -->
+              <g fill="none" stroke="#35644d" stroke-width="2.2" stroke-linecap="round" opacity=".8">
+                <path d="M120 718 q2 -10 6 -13 M124 718 q2 -9 5 -14 M128 718 q3 -8 7 -10"/>
+                <path d="M196 728 q2 -8 5 -11 M200 728 q2 -8 6 -13 M204 728 q3 -7 6 -9"/>
+                <path d="M242 706 q2 -8 6 -11 M246 706 q2 -8 5 -12 M250 706 q3 -6 6 -8"/>
+                <path d="M332 692 q2 -8 5 -11 M336 692 q2 -8 6 -12 M340 692 q3 -6 6 -9"/>
+                <path d="M154 682 q2 -7 5 -10 M158 682 q2 -7 5 -11 M162 682 q3 -6 5 -8"/>
+              </g>
+
+              <g transform="translate(48 744) rotate(-5)">
+                <ellipse cx="60" cy="16" rx="68" ry="16" fill="#ffe6f0" opacity=".8"/>
+                <ellipse cx="60" cy="13" rx="59" ry="12" fill="url(#hPond)" stroke="#9a617e" stroke-width="1.8"/>
+                <path d="M26 15 C46 20 72 10 92 14" fill="none" stroke="#fff" stroke-width="2" opacity=".6" stroke-linecap="round"/>
+                <ellipse cx="48" cy="8" rx="16" ry="2.4" fill="#fff" opacity=".75"/>
+              </g>
+
+              <g transform="translate(360 742) rotate(5)">
+                <ellipse cx="42" cy="13" rx="44" ry="11" fill="#ffe6f0" opacity=".65"/>
+                <ellipse cx="42" cy="11" rx="38" ry="8" fill="url(#hPond)" stroke="#9a617e" stroke-width="1.6"/>
+                <path d="M22 12 C34 15 48 8 62 11" fill="none" stroke="#fff" stroke-width="1.6" opacity=".6" stroke-linecap="round"/>
+              </g>
+
+              <!-- wildflower freckles in the meadow -->
+              <g opacity=".8">
+                <circle cx="148" cy="724" r="2.2" fill="#ffd3e2"/>
+                <circle cx="162" cy="734" r="1.6" fill="#fff6da"/>
+                <circle cx="116" cy="714" r="1.7" fill="#fff6da"/>
+                <circle cx="206" cy="718" r="2" fill="#ffd3e2"/>
+                <circle cx="288" cy="727" r="1.6" fill="#fff6da"/>
+                <circle cx="304" cy="744" r="2.1" fill="#ffd3e2"/>
+                <circle cx="232" cy="736" r="1.5" fill="#ffe9f1"/>
+                <circle cx="258" cy="706" r="1.7" fill="#ffd3e2"/>
+                <circle cx="330" cy="672" r="1.6" fill="#fff6da"/>
+                <circle cx="302" cy="684" r="1.4" fill="#ffd3e2"/>
+              </g>
+            </g>
+
+            <!-- foreground hill, big tulips & Hello Kitty -->
+            <g class="hero__layer hero__layer--front" data-speed="0.16">
+              <path d="M-20 810 C80 768 170 788 250 805 C330 822 382 800 450 770 L450 900 L430 900 L-20 900 Z" fill="url(#hHillFront)" stroke="#38684f" stroke-width="2.8" stroke-linejoin="round"/>
+              <path d="M248 900 C292 852 362 822 450 800 L450 900 Z" fill="#5f9b7e" opacity=".55" stroke="#35614b" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M-20 810 C80 768 170 788 250 805 C330 822 382 800 450 770" fill="none" stroke="#d4eccb" stroke-width="2" opacity=".3"/>
+
+              <!-- left tulip bouquet -->
+              <g transform="translate(5 669) scale(.93)">
+                <g class="h-sway" style="--sway-delay:-1.2s"><use href="#tulip-art" style="--tulip-left:#ffa4c8;--tulip-right:#ffb8d3;--tulip-front:#ffd6e6;--tulip-back:#ea6c9a"/></g>
+              </g>
+              <g transform="translate(41 706) scale(.8)">
+                <g class="h-sway" style="--sway-delay:-2.7s"><use href="#tulip-art" style="--tulip-left:#ffc9dc;--tulip-right:#ffd8e7;--tulip-front:#fff1f6;--tulip-back:#f193b5"/></g>
+              </g>
+              <g transform="translate(-15 726) scale(.8)">
+                <g class="h-sway" style="--sway-delay:-.4s"><use href="#tulip-art" style="--tulip-left:#ff96bd;--tulip-right:#ffadd0;--tulip-front:#ffd0e3;--tulip-back:#e55a8d"/></g>
+              </g>
+              <g transform="translate(82 756) scale(.64)">
+                <g class="h-sway" style="--sway-delay:-3.3s"><use href="#tulip-art" style="--tulip-left:#ffb6d2;--tulip-right:#ffc8de;--tulip-front:#ffe7f1;--tulip-back:#f083ab"/></g>
+              </g>
+
+              <!-- right tulips behind Kitty -->
+              <g transform="translate(402 694) scale(.8)">
+                <g class="h-sway" style="--sway-delay:-2s"><use href="#tulip-art" style="--tulip-left:#ffb0ce;--tulip-right:#ffc3d9;--tulip-front:#ffe0ec;--tulip-back:#ee7da6"/></g>
+              </g>
+              <g transform="translate(336 750) scale(.62)">
+                <g class="h-sway" style="--sway-delay:-.9s"><use href="#tulip-art" style="--tulip-left:#ff97be;--tulip-right:#ffafd0;--tulip-front:#ffd3e4;--tulip-back:#e45b8c"/></g>
+              </g>
+
+              <!-- daisies -->
+              <use href="#hDaisy" transform="translate(150 832) scale(1.25)"/>
+              <use href="#hDaisy" transform="translate(190 862) scale(1)"/>
+              <use href="#hDaisy" transform="translate(112 866) scale(1)"/>
+              <use href="#hDaisy" transform="translate(224 886) scale(1.2)"/>
+              <use href="#hDaisy" transform="translate(394 868) scale(1.1)"/>
+              <use href="#hDaisy" transform="translate(366 888) scale(1.25)"/>
+              <use href="#hDaisy" transform="translate(340 846) scale(.9)"/>
+
+              <!-- small color accents -->
+              <g>
+                <circle cx="144" cy="848" r="2.4" fill="#fff5f0" opacity=".85"/>
+                <circle cx="170" cy="868" r="2" fill="#ffd4e4" opacity=".9"/>
+                <circle cx="208" cy="850" r="2.2" fill="#fff1c8" opacity=".9"/>
+                <circle cx="252" cy="878" r="2" fill="#ffd4e4" opacity=".85"/>
+                <circle cx="362" cy="854" r="2.1" fill="#fff1c8" opacity=".9"/>
+                <circle cx="314" cy="870" r="2" fill="#ffd4e4" opacity=".85"/>
+                <circle cx="406" cy="832" r="2" fill="#fff5f0" opacity=".8"/>
+              </g>
+
+              <!-- ink grass tufts -->
+              <g fill="none" stroke="#2f5d45" stroke-width="2.2" stroke-linecap="round" opacity=".85">
+                <path d="M132 858 q2 -10 6 -13 M136 858 q2 -9 5 -14 M140 858 q3 -8 7 -10"/>
+                <path d="M208 878 q2 -9 6 -12 M212 878 q2 -8 5 -13 M216 878 q3 -7 6 -9"/>
+                <path d="M328 862 q2 -9 5 -12 M332 862 q2 -8 6 -13 M336 862 q3 -7 6 -9"/>
+                <path d="M374 884 q2 -8 5 -11 M378 884 q2 -7 5 -11 M382 884 q3 -6 5 -8"/>
+              </g>
+
+              <!-- Hello Kitty in the meadow (original fan art) -->
+              <ellipse cx="290" cy="826" rx="65" ry="11" fill="#3f6f5c" opacity=".2"/>
+              <g transform="translate(258 650) scale(.6)">
+                <g class="h-kitty-sway"><use href="#kitty-full-art"/></g>
+              </g>
+
+              <!-- a tiny tulip in front of the hill for depth -->
+              <g transform="translate(142 778) scale(.55)">
+                <g class="h-sway" style="--sway-delay:-4s"><use href="#tulip-art" style="--tulip-left:#ffb1cf;--tulip-right:#ffc2d8;--tulip-front:#ffe2ed;--tulip-back:#ef7fa8"/></g>
+              </g>
+            </g>
+          </svg>
+        </div>
+
+        <div class="hero__petals" id="heroPetals" aria-hidden="true"></div>
+        <div class="hero__vignette" aria-hidden="true"></div>
+
+        <div class="hero__content">
+          <p class="hero__eyebrow"><span></span> A LITTLE BIRTHDAY WISH <span></span></p>
+          <h1 class="hero__title" id="hero-title" tabindex="-1">
+            <span class="hero__script">Happy Birthday,</span>
+            <span class="hero__name">Róssely</span>
+          </h1>
+          <p class="hero__sub">Eres una muñequita taaaan Preciosa, My Little Doll</p>
+        </div>
+
+        <a class="hero__scroll" href="#us" aria-label="Scroll to our story">
+          <span>scroll for your surprise</span>
+          <span class="hero__scroll-dot"><svg class="icon"><use href="#i-chevron-down"/></svg></span>
+        </a>
+      </section>
+
+      <!-- ─────────────────────────── OUR STORY / PHOTOS ─────────────────────────── -->
+      <section class="section section--us" id="us" aria-labelledby="us-title">
+        <div class="wrap">
+          <header class="section__head reveal">
+            <p class="kicker"><span class="kicker__num">01</span> Our little story</p>
+            <h2 class="section__title" id="us-title">Every chapter<br><em>with you</em></h2>
+            <p class="section__lede">Ever since the day we met and hugged for the first time, you've made me feel so special. </p>
+          </header>
+        </div>
+
+        <div class="memory-wrap reveal" style="--delay:.08s">
+          <div class="memory-rail" id="memoryRail" tabindex="0" role="group" aria-label="Photo memories of us. Swipe or use the arrow keys to browse.">
+            <figure class="memory-card" data-index="0" style="--tilt:-2.3deg">
+              <span class="memory-card__tape" aria-hidden="true"></span>
+              <span class="memory-card__num" aria-hidden="true">01</span>
+              <button class="memory-card__photo" type="button" data-open-photo="0" aria-label="Open photo us1: [Caption for us1]">
+                <img src="photos/us1.jpg" alt="[Photo of us 1 — add your own description]" width="900" height="1125" loading="lazy" decoding="async" draggable="false">
+                <span class="memory-card__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+              </button>
+              <figcaption>
+                <span class="memory-card__cap">[Cuanto te amo...]</span>
+                <span class="memory-card__date">cuando por primera vez me sentí en una relación de verdad.</span>
+              </figcaption>
+            </figure>
+
+            <figure class="memory-card" data-index="1" style="--tilt:1.8deg">
+              <span class="memory-card__tape" aria-hidden="true"></span>
+              <span class="memory-card__num" aria-hidden="true">02</span>
+              <button class="memory-card__photo" type="button" data-open-photo="1" aria-label="Open photo us2: [Caption for us2]">
+                <img src="photos/us2.jpg" alt="[Photo of us 2 — add your own description]" width="900" height="1125" loading="lazy" decoding="async" draggable="false">
+                <span class="memory-card__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+              </button>
+              <figcaption>
+                <span class="memory-card__cap">[Que bien se sintió...]</span>
+                <span class="memory-card__date">tener a mi mundo encima de mí por primera vez.</span>
+              </figcaption>
+            </figure>
+
+            <figure class="memory-card" data-index="2" style="--tilt:-1.6deg">
+              <span class="memory-card__tape" aria-hidden="true"></span>
+              <span class="memory-card__num" aria-hidden="true">03</span>
+              <button class="memory-card__photo" type="button" data-open-photo="2" aria-label="Open photo us3: [Caption for us3]">
+                <img src="photos/us3.jpg" alt="[Photo of us 3 — add your own description]" width="900" height="1125" loading="lazy" decoding="async" draggable="false">
+                <span class="memory-card__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+              </button>
+              <figcaption>
+                <span class="memory-card__cap">[Que orgulloso estaba]</span>
+                <span class="memory-card__date">Cuando viniste por primera vez al salon de mami</span>
+              </figcaption>
+            </figure>
+
+            <figure class="memory-card" data-index="3" style="--tilt:2.2deg">
+              <span class="memory-card__tape" aria-hidden="true"></span>
+              <span class="memory-card__num" aria-hidden="true">04</span>
+              <button class="memory-card__photo" type="button" data-open-photo="3" aria-label="Open photo us4: [Caption for us4]">
+                <img src="photos/us4.jpg" alt="[Photo of us 4 — add your own description]" width="900" height="1125" loading="lazy" decoding="async" draggable="false">
+                <span class="memory-card__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+              </button>
+              <figcaption>
+                <span class="memory-card__cap">[Mira que LIIINDA eres. ]</span>
+                <span class="memory-card__date">[12/16/2024]</span>
+              </figcaption>
+            </figure>
+
+            <figure class="memory-card" data-index="4" style="--tilt:-2deg">
+              <span class="memory-card__tape" aria-hidden="true"></span>
+              <span class="memory-card__num" aria-hidden="true">05</span>
+              <button class="memory-card__photo" type="button" data-open-photo="4" aria-label="Open photo us5: [Caption for us5]">
+                <img src="photos/us5.jpg" alt="[Photo of us 5 — add your own description]" width="900" height="1125" loading="lazy" decoding="async" draggable="false">
+                <span class="memory-card__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+              </button>
+              <figcaption>
+                <span class="memory-card__cap">[Sentí que te habia perdido..]</span>
+                <span class="memory-card__date">Pero, no podia aceptarlo. busqué la manera de salir juntos.</span>
+              </figcaption>
+            </figure>
+
+            <figure class="memory-card" data-index="5" style="--tilt:1.5deg">
+              <span class="memory-card__tape" aria-hidden="true"></span>
+              <span class="memory-card__num" aria-hidden="true">06</span>
+              <button class="memory-card__photo" type="button" data-open-photo="5" aria-label="Open photo us6: [Caption for us6]">
+                <img src="photos/us6.jpg" alt="[Photo of us 6 — add your own description]" width="900" height="1125" loading="lazy" decoding="async" draggable="false">
+                <span class="memory-card__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+              </button>
+              <figcaption>
+                <span class="memory-card__cap">[a little cute flower aren't you?]</span>
+                <span class="memory-card__date">La primera vez que le encontré sentido a regalar flores.</span>
+              </figcaption>
+            </figure>
+
+            <figure class="memory-card" data-index="6" style="--tilt:-1.7deg">
+              <span class="memory-card__tape" aria-hidden="true"></span>
+              <span class="memory-card__num" aria-hidden="true">07</span>
+              <button class="memory-card__photo" type="button" data-open-photo="6" aria-label="Open photo us7: [Caption for us7]">
+                <img src="photos/us7.jpg" alt="[Photo of us 7 — add your own description]" width="900" height="1125" loading="lazy" decoding="async" draggable="false">
+                <span class="memory-card__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+              </button>
+              <figcaption>
+                <span class="memory-card__cap">[Pose Róssely.]</span>
+                <span class="memory-card__date">Amo tu pose insignia y tu dazz cam estrambotica</span>
+              </figcaption>
+            </figure>
+
+            <figure class="memory-card" data-index="7" style="--tilt:1.8deg">
+              <span class="memory-card__tape" aria-hidden="true"></span>
+              <span class="memory-card__num" aria-hidden="true">08</span>
+              <button class="memory-card__photo" type="button" data-open-photo="7" aria-label="Open photo us8: [Caption for us8]">
+                <img src="photos/us8.jpg" alt="[Photo of us 8 — add your own description]" width="900" height="1125" loading="lazy" decoding="async" draggable="false">
+                <span class="memory-card__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+              </button>
+              <figcaption>
+                <span class="memory-card__cap">[Pero.. qué sería de mí sin tu dazzcam?]</span>
+                <span class="memory-card__date">no puede ser que dije esto. ¿ahora cómo la critico?</span>
+              </figcaption>
+            </figure>
+
+            <figure class="memory-card" data-index="8" style="--tilt:-2.1deg">
+              <span class="memory-card__tape" aria-hidden="true"></span>
+              <span class="memory-card__num" aria-hidden="true">09</span>
+              <button class="memory-card__photo" type="button" data-open-photo="8" aria-label="Open photo us9: [Caption for us9]">
+                <img src="photos/us9.jpg" alt="[Photo of us 9 — add your own description]" width="900" height="1125" loading="lazy" decoding="async" draggable="false">
+                <span class="memory-card__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+              </button>
+              <figcaption>
+                <span class="memory-card__cap">[Mira que guapos.]</span>
+                <span class="memory-card__date">Quién diría que yo acabaría tirándome fotos así.</span>
+              </figcaption>
+            </figure>
+
+            <figure class="memory-card" data-index="9" style="--tilt:2deg">
+              <span class="memory-card__tape" aria-hidden="true"></span>
+              <span class="memory-card__num" aria-hidden="true">10</span>
+              <button class="memory-card__photo" type="button" data-open-photo="9" aria-label="Open photo us10: [Caption for us10]">
+                <img src="photos/us10.jpg" alt="[Photo of us 10 — add your own description]" width="900" height="1125" loading="lazy" decoding="async" draggable="false">
+                <span class="memory-card__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+              </button>
+              <figcaption>
+                <span class="memory-card__cap">[Otra foto con las flores..]</span>
+                <span class="memory-card__date">NO PUEDO EVITARLO, ERES MUY LINDA.</span>
+              </figcaption>
+            </figure>
+
+            <figure class="memory-card" data-index="10" style="--tilt:-1.5deg">
+              <span class="memory-card__tape" aria-hidden="true"></span>
+              <span class="memory-card__num" aria-hidden="true">11</span>
+              <button class="memory-card__photo" type="button" data-open-photo="10" aria-label="Open photo us11: [Caption for us11]">
+                <img src="photos/us11.jpg" alt="[Photo of us 11 — add your own description]" width="900" height="1125" loading="lazy" decoding="async" draggable="false">
+                <span class="memory-card__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+              </button>
+              <figcaption>
+                <span class="memory-card__cap">[Mi Mini Lucero.]</span>
+                <span class="memory-card__date">No te haces una idea de las veces que he enseñado esta foto.</span>
+              </figcaption>
+            </figure>
+
+            <figure class="memory-card" data-index="11" style="--tilt:1.6deg">
+              <span class="memory-card__tape" aria-hidden="true"></span>
+              <span class="memory-card__num" aria-hidden="true">12</span>
+              <button class="memory-card__photo" type="button" data-open-photo="11" aria-label="Open photo us12: [Caption for us12]">
+                <img src="photos/us12.jpg" alt="[Photo of us 12 — add your own description]" width="900" height="1125" loading="lazy" decoding="async" draggable="false">
+                <span class="memory-card__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+              </button>
+              <figcaption>
+                <span class="memory-card__cap">[Beshito]</span>
+                <span class="memory-card__date">la mala calidad no importa cuando el momento es tan perfecto.</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="memory-nav">
+            <button class="round-btn memory-nav__arrow" id="railPrev" type="button" aria-label="Previous memory"><svg class="icon"><use href="#i-arrow-left"/></svg></button>
+            <div class="memory-dots" id="memoryDots" role="group" aria-label="Choose a memory"></div>
+            <button class="round-btn memory-nav__arrow" id="railNext" type="button" aria-label="Next memory"><svg class="icon"><use href="#i-arrow-right"/></svg></button>
+          </div>
+          <p class="swipe-hint" aria-hidden="true">swipe through our moments <svg class="icon"><use href="#i-arrow-right"/></svg></p>
+        </div>
+      </section>
+
+      <!-- ─────────────────────────── LITTLE THINGS / TULIP NOTES ─────────────────────────── -->
+      <section class="section section--notes" id="notes" aria-labelledby="notes-title">
+        <div class="wrap">
+          <header class="section__head reveal">
+            <p class="kicker"><span class="kicker__num">02</span> Little things I love</p>
+            <h2 class="section__title" id="notes-title">Pick a tulip,<br><em>find a reason</em></h2>
+            <p class="section__lede"></p>
+          </header>
+
+          <div class="tulip-garden reveal" id="tulipGarden" style="--delay:.08s">
+            <button class="tulip-pick" type="button" data-note="0" style="--h:160px;--tilt:-5deg">
+              <span class="tulip-pick__art">
+                <svg viewBox="0 0 120 200" aria-hidden="true">
+                  <use href="#tulip-art" style="--tulip-left:#ff9fc4;--tulip-right:#ffb5d2;--tulip-front:#ffd7e7;--tulip-back:#ec6f9d;--tulip-leaf-1:#76aa84;--tulip-leaf-2:#619675"/>
+                </svg>
+              </span>
+              <span class="tulip-pick__num" aria-hidden="true">01</span>
+            </button>
+            <button class="tulip-pick" type="button" data-note="1" style="--h:138px;--tilt:4deg">
+              <span class="tulip-pick__art">
+                <svg viewBox="0 0 120 200" aria-hidden="true">
+                  <use href="#tulip-art" style="--tulip-left:#ffc8dc;--tulip-right:#ffd7e6;--tulip-front:#fff1f5;--tulip-back:#f297b8;--tulip-leaf-1:#8bbb96;--tulip-leaf-2:#70a180"/>
+                </svg>
+              </span>
+              <span class="tulip-pick__num" aria-hidden="true">02</span>
+            </button>
+            <button class="tulip-pick" type="button" data-note="2" style="--h:178px;--tilt:-2deg">
+              <span class="tulip-pick__art">
+                <svg viewBox="0 0 120 200" aria-hidden="true">
+                  <use href="#tulip-art" style="--tulip-left:#ff8eba;--tulip-right:#ffa6cb;--tulip-front:#ffcde1;--tulip-back:#e45a8d;--tulip-leaf-1:#6da37e;--tulip-leaf-2:#588f6e"/>
+                </svg>
+              </span>
+              <span class="tulip-pick__num" aria-hidden="true">03</span>
+            </button>
+            <button class="tulip-pick" type="button" data-note="3" style="--h:144px;--tilt:5deg">
+              <span class="tulip-pick__art">
+                <svg viewBox="0 0 120 200" aria-hidden="true">
+                  <use href="#tulip-art" style="--tulip-left:#ffd3b8;--tulip-right:#ffe0cb;--tulip-front:#fff3e8;--tulip-back:#f6af8f;--tulip-leaf-1:#86b58f;--tulip-leaf-2:#6b9f7c"/>
+                </svg>
+              </span>
+              <span class="tulip-pick__num" aria-hidden="true">04</span>
+            </button>
+            <button class="tulip-pick" type="button" data-note="4" style="--h:166px;--tilt:-3deg">
+              <span class="tulip-pick__art">
+                <svg viewBox="0 0 120 200" aria-hidden="true">
+                  <use href="#tulip-art" style="--tulip-left:#f4b5cc;--tulip-right:#ffcadd;--tulip-front:#ffe9f1;--tulip-back:#e486ac;--tulip-leaf-1:#78ad88;--tulip-leaf-2:#619777"/>
+                </svg>
+              </span>
+              <span class="tulip-pick__num" aria-hidden="true">05</span>
+            </button>
+          </div>
+          <p class="tap-hint" aria-hidden="true">tap a tulip to read or listen</p>
+        </div>
+      </section>
+
+      <!-- ─────────────────────────── MAKE A WISH / CAKE ─────────────────────────── -->
+      <section class="section section--wish" id="wish" aria-labelledby="wish-title">
+        <div class="wish-stars" id="wishStars" aria-hidden="true"></div>
+        <div class="wrap">
+          <header class="section__head reveal">
+            <p class="kicker"><span class="kicker__num">03</span> Make a wish</p>
+            <h2 class="section__title" id="wish-title">Close your eyes,<br><em>make a wish</em></h2>
+            <p class="section__lede">No seas estupidita, topale a cada velita para soplarla!!</p>
+          </header>
+
+          <div class="wish-stage reveal" id="wishStage">
+            <div class="wish-halo" aria-hidden="true"></div>
+            <div class="wish-cake-wrap">
+              <svg class="wish-kitty" viewBox="0 0 200 160" aria-hidden="true">
+                <use href="#kitty-head-art"/>
+              </svg>
+
+              <div class="cake" aria-hidden="true">
+                <div class="cake__plate"></div>
+                <div class="cake__tier cake__tier--bottom">
+                  <span class="cake__topper-star cake__topper-star--a">✦</span>
+                  <span class="cake__topper-star cake__topper-star--b">✦</span>
+                </div>
+                <div class="cake__tier cake__tier--middle"></div>
+                <div class="cake__tier cake__tier--top"></div>
+                <div class="cake__ribbon"></div>
+              </div>
+
+              <div class="candles" role="group" aria-label="Three birthday candles">
+                <button class="candle" type="button" data-candle="0" aria-label="Blow out candle 1">
+                  <span class="candle__glow" aria-hidden="true"></span>
+                  <span class="candle__flame" aria-hidden="true"></span>
+                  <span class="candle__smoke" aria-hidden="true"></span>
+                  <span class="candle__stick" aria-hidden="true"></span>
+                </button>
+                <button class="candle" type="button" data-candle="1" aria-label="Blow out candle 2">
+                  <span class="candle__glow" aria-hidden="true"></span>
+                  <span class="candle__flame" aria-hidden="true"></span>
+                  <span class="candle__smoke" aria-hidden="true"></span>
+                  <span class="candle__stick" aria-hidden="true"></span>
+                </button>
+                <button class="candle" type="button" data-candle="2" aria-label="Blow out candle 3">
+                  <span class="candle__glow" aria-hidden="true"></span>
+                  <span class="candle__flame" aria-hidden="true"></span>
+                  <span class="candle__smoke" aria-hidden="true"></span>
+                  <span class="candle__stick" aria-hidden="true"></span>
+                </button>
+              </div>
+            </div>
+
+            <p class="wish-status" id="wishStatus" role="status" aria-live="polite">Three little candles, one big wish.</p>
+
+            <div class="wish-message" id="wishMessage" inert>
+              <div class="wish-message__inner">
+                <div class="wish-message__card">
+                  <svg class="wish-message__sparkle" aria-hidden="true"><use href="#i-sparkle"/></svg>
+                  <p class="wish-message__script">wish granted</p>
+                  <h3>No sé qué pediste al soplar, pero definitivamente me robé una de esas velitas para desear que estemos siempre juntos, en las buenas y en las malas. Que sigamos amándonos cada día más y sintiéndonos tan orgullosos cada vez que hablamos del otro. Te amo, Rosse.</h3>
+                </div>
+              </div>
+            </div>
+
+            <button class="text-btn" id="relightBtn" type="button" hidden>
+              <svg class="icon" aria-hidden="true"><use href="#i-replay"/></svg>
+              Light the candles again
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ─────────────────────────── THE LETTER ─────────────────────────── -->
+      <section class="section section--letter" id="letter" aria-labelledby="letter-title">
+        <div class="wrap wrap--narrow">
+          <header class="section__head reveal">
+            <p class="kicker"><span class="kicker__num">04</span> Just between us</p>
+            <h2 class="section__title" id="letter-title">A letter<br><em>for you</em></h2>
+            <p class="section__lede">Some things are better said on paper. (yo se que esto es una pantalla pero shhh)</p>
+          </header>
+
+          <div class="letter-wrap reveal" style="--delay:.08s">
+            <div class="envelope-scene">
+              <button class="envelope" id="envelope" type="button" aria-expanded="false" aria-controls="letterReveal" aria-label="Open the birthday letter">
+                <span class="envelope__back" aria-hidden="true"></span>
+                <span class="envelope__paper" aria-hidden="true">
+                  <span class="envelope__paper-line"></span>
+                  <span class="envelope__paper-line"></span>
+                  <span class="envelope__paper-line"></span>
+                </span>
+                <span class="envelope__front" aria-hidden="true"></span>
+                <span class="envelope__flap" aria-hidden="true"></span>
+                <span class="envelope__seal" aria-hidden="true">
+                  <svg viewBox="0 0 120 200"><use href="#tulip-art" style="--tulip-left:#fff7fb;--tulip-right:#ffeaf2;--tulip-front:#fff;--tulip-back:#ffd8e8;--tulip-stem:#ffe4ee;--tulip-leaf-1:#ffeaf2;--tulip-leaf-2:#ffd6e6"/></svg>
+                </span>
+              </button>
+              <p class="envelope-hint" id="envelopeHint">tap to open your letter</p>
+            </div>
+
+            <div class="letter-reveal" id="letterReveal" inert>
+              <div class="letter-reveal__inner">
+                <article class="letter-card" tabindex="-1">
+                  <span class="letter-card__tape" aria-hidden="true"></span>
+                  <svg class="letter-card__watermark" viewBox="0 0 120 200" aria-hidden="true"><use href="#tulip-art"/></svg>
+                  <p class="letter-card__date">[16/12/2026]</p>
+                  <p class="letter-card__hello">My dearest Róssely,</p>
+                  <p>Sabes que a mí no me hace ilusión mi cumpleaños, pero desde que el tuyo se está acercando todo se siente distinto.</p>
+                  <p>Aún me río de nosotros peleando con la IA para que nos arregle una foto.</p>
+                  <p>Perdón por hacer que esto parezca un examen de inglés con tanta vaina en otro idioma. Es que sabes que casi no sé expresar mis sentimientos en español.</p>
+                  <p>Te amo tanto y deseo amarte cada día.</p>
+                  <p>Quiero que todo el mundo escuche que te amo y me alegro tanto de poder hacerlo.</p>
+                  <p>Odio sentir que te pierdo, lo odio totalmente.</p>
+                  <p>Tal vez por eso me siento un poco inseguro, sintiendo a veces que no soy suficiente para ti.</p>
+                  <p>Pero créeme que trabajo todos los días en mi mentalidad para que tú nunca te veas afectada por eso.</p>
+                  <p>Te amo demasiado, Rosse, y muchas gracias por estar siempre a mi lado.</p>
+                  <p class="letter-card__sign">Always yours,<br><span class="letter-card__name">Keuris</span></p>
+                  <span class="letter-card__seal" aria-hidden="true">
+                    <svg viewBox="0 0 120 200"><use href="#tulip-art" style="--tulip-left:#fff7fb;--tulip-right:#ffeaf2;--tulip-front:#fff;--tulip-back:#ffd8e8;--tulip-stem:#ffe4ee;--tulip-leaf-1:#ffeaf2;--tulip-leaf-2:#ffd6e6"/></svg>
+                  </span>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+        <svg class="section__watermark section__watermark--letter" viewBox="0 0 120 200" aria-hidden="true"><use href="#tulip-art"/></svg>
+      </section>
+
+      <!-- ─────────────────────────── FINALE ─────────────────────────── -->
+      <section class="finale" id="finale" aria-labelledby="finale-title">
+        <div class="finale__sky" aria-hidden="true">
+          <div class="finale__stars" id="finaleStars"></div>
+          <svg class="finale__moon" viewBox="0 0 120 120">
+            <path d="M76 16a47 47 0 1 0 27 81 40 40 0 1 1-27-81Z" fill="#ffe9d5" stroke="#f7cdaa" stroke-width="2.6" stroke-linejoin="round"/>
+            <circle cx="92" cy="30" r="3" fill="#fff4e7" opacity=".85"/>
+            <path d="M73 59 q4 4 8 0" fill="none" stroke="#b17a6f" stroke-width="2.2" stroke-linecap="round" opacity=".8"/>
+            <path d="M77 70 q5 4 10 0" fill="none" stroke="#b17a6f" stroke-width="2.2" stroke-linecap="round" opacity=".8"/>
+            <circle cx="66" cy="69" r="3.2" fill="#ffcdb9" opacity=".55"/>
+          </svg>
+          <span class="finale__shooting"></span>
+        </div>
+
+        <div class="wrap finale__wrap">
+          <div class="finale__content reveal">
+            <p class="finale__kicker">ONE LAST LITTLE THING</p>
+            <h2 class="finale__title" id="finale-title">
+              <span class="finale__script">Happy Birthday,</span>
+              <span class="finale__name">Róssely</span>
+            </h2>
+            <p class="finale__message">Te amo mi coshita hermosa!!</p>
+
+            <button class="love-btn" id="loveButton" type="button">
+              <svg class="icon icon--heart" aria-hidden="true"><use href="#i-heart"/></svg>
+              <span>tap for a little extra love</span>
+            </button>
+            <p class="love-response" id="loveResponse" role="status" aria-live="polite">I'm going to love you more every single day, and I never want you to feel like you're too much or a burden. You're all I want in my life; the rest is just passing by.</p>
+
+            <button class="text-btn finale__replay" id="replayBtn" type="button">
+              <svg class="icon" aria-hidden="true"><use href="#i-replay"/></svg>
+              start from the top
+            </button>
+          </div>
+
+          <div class="finale__garden" aria-hidden="true">
+            <svg viewBox="0 0 430 380" preserveAspectRatio="xMidYMax slice">
+              <defs>
+                <radialGradient id="gGlow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0" stop-color="#ffd4e2" stop-opacity=".52"/>
+                  <stop offset=".55" stop-color="#ff9ec4" stop-opacity=".16"/>
+                  <stop offset="1" stop-color="#ff9ec4" stop-opacity="0"/>
+                </radialGradient>
+                <radialGradient id="gLamp" cx="50%" cy="50%" r="50%">
+                  <stop offset="0" stop-color="#fff4c4" stop-opacity=".95"/>
+                  <stop offset=".35" stop-color="#ffd27f" stop-opacity=".45"/>
+                  <stop offset="1" stop-color="#ffd27f" stop-opacity="0"/>
+                </radialGradient>
+              </defs>
+
+              <ellipse cx="215" cy="260" rx="220" ry="110" fill="url(#gGlow)"/>
+              <path d="M-20 276 C56 236 140 252 218 232 C294 212 354 240 450 212 L450 380 L-20 380 Z" fill="#4b2440" stroke="#8c5678" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M-20 322 C64 282 148 296 232 280 C310 264 366 288 450 264 L450 380 L-20 380 Z" fill="#2f1428" stroke="#653755" stroke-width="2" stroke-linejoin="round"/>
+
+              <!-- tulips behind the kitty -->
+              <g transform="translate(34 214) scale(.64)">
+                <g class="g-sway" style="--sway-delay:-1s"><use href="#tulip-art" style="--tulip-left:#ef96b8;--tulip-right:#f6acc8;--tulip-front:#ffd1e1;--tulip-back:#cf5c87;--tulip-leaf-1:#356350;--tulip-leaf-2:#294d3f;--tulip-stem:#3f6c55"/></g>
+              </g>
+              <g transform="translate(372 202) scale(.68)">
+                <g class="g-sway" style="--sway-delay:-2.2s"><use href="#tulip-art" style="--tulip-left:#ffa4c7;--tulip-right:#ffb9d3;--tulip-front:#ffdbe9;--tulip-back:#e16e9b;--tulip-leaf-1:#3f6c55;--tulip-leaf-2:#2e5644;--tulip-stem:#4c7b61"/></g>
+              </g>
+              <g transform="translate(100 246) scale(.46)">
+                <g class="g-sway" style="--sway-delay:-2.8s"><use href="#tulip-art" style="--tulip-left:#d986aa;--tulip-right:#e69abb;--tulip-front:#f6c3d7;--tulip-back:#b64d77;--tulip-leaf-1:#2f5946;--tulip-leaf-2:#264739;--tulip-stem:#3b634e"/></g>
+              </g>
+
+              <!-- front hill -->
+              <path d="M-20 344 C76 308 164 324 250 312 C326 301 382 316 450 296 L450 380 L-20 380 Z" fill="#210d1c" stroke="#0c040e" stroke-width="2.2" stroke-linejoin="round"/>
+
+              <!-- warm lantern glow -->
+              <circle cx="330" cy="308" r="88" fill="url(#gLamp)"/>
+
+              <!-- Hello Kitty in the birthday garden -->
+              <ellipse cx="200" cy="352" rx="62" ry="10" fill="#050208" opacity=".3"/>
+              <g transform="translate(128 184) scale(.58)">
+                <g class="g-kitty-sway"><use href="#kitty-full-art"/></g>
+              </g>
+
+              <!-- lantern -->
+              <g transform="translate(330 300)">
+                <path d="M-13 -28 C-13 -40 13 -40 13 -28" fill="none" stroke="#6a3446" stroke-width="2.6" stroke-linecap="round"/>
+                <rect x="-13" y="-28" width="26" height="7" rx="3" fill="#f4c777" stroke="#6a3446" stroke-width="1.6"/>
+                <rect x="-11" y="-21" width="22" height="32" rx="6" fill="#ffe7a6"/>
+                <rect x="-11" y="-21" width="22" height="32" rx="6" fill="none" stroke="#6a3446" stroke-width="2.2"/>
+                <path d="M-4 -19 V9 M4 -19 V9" stroke="#c8924b" stroke-width="1.5" opacity=".65"/>
+                <rect x="-15" y="10" width="30" height="6" rx="3" fill="#c8924b" stroke="#6a3446" stroke-width="1.6"/>
+              </g>
+
+              <!-- tulips in the foreground -->
+              <g transform="translate(-6 266) scale(.6)">
+                <g class="g-sway" style="--sway-delay:-.5s"><use href="#tulip-art" style="--tulip-left:#f091b5;--tulip-right:#f7aac8;--tulip-front:#ffd0e0;--tulip-back:#c95783;--tulip-leaf-1:#2c5543;--tulip-leaf-2:#234336;--tulip-stem:#3a624d"/></g>
+              </g>
+              <g transform="translate(54 300) scale(.42)">
+                <g class="g-sway" style="--sway-delay:-1.6s"><use href="#tulip-art" style="--tulip-left:#d986a9;--tulip-right:#e69cbb;--tulip-front:#f2c0d4;--tulip-back:#ad4870;--tulip-leaf-1:#244638;--tulip-leaf-2:#1d392d;--tulip-stem:#345a46"/></g>
+              </g>
+              <g transform="translate(392 288) scale(.5)">
+                <g class="g-sway" style="--sway-delay:-2.4s"><use href="#tulip-art" style="--tulip-left:#e98eaf;--tulip-right:#f3a6c3;--tulip-front:#ffcfe0;--tulip-back:#bd5079;--tulip-leaf-1:#2a503f;--tulip-leaf-2:#203f32;--tulip-stem:#385f4a"/></g>
+              </g>
+
+              <!-- little flowers -->
+              <g opacity=".8">
+                <circle cx="116" cy="342" r="2.2" fill="#ffd5e4"/>
+                <circle cx="274" cy="336" r="2" fill="#ffe5ee"/>
+                <circle cx="300" cy="324" r="2.3" fill="#ffd5e4"/>
+                <circle cx="356" cy="350" r="2" fill="#ffe5ee"/>
+                <circle cx="82" cy="334" r="1.7" fill="#ffe5ee"/>
+                <circle cx="378" cy="326" r="1.8" fill="#ffd5e4"/>
+                <circle cx="246" cy="350" r="1.8" fill="#ffcf9f"/>
+              </g>
+            </svg>
+            <div class="finale__fireflies" id="finaleFireflies"></div>
+          </div>
+
+          <footer class="footer">
+            <svg class="footer__mark" viewBox="0 0 120 200" aria-hidden="true"><use href="#tulip-art"/></svg>
+            <p>Made with my whole heart, a little code &amp; quite a lot of tulips.</p>
+            <p class="footer__small">for Róssely, always &nbsp;·&nbsp; by Keuris (ODIO DIBUJAAAR)</p>
+          </footer>
+        </div>
+
+        <div class="finale__petals" id="finalePetals" aria-hidden="true"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════════════════
+       PHOTO LIGHTBOX
+       ═══════════════════════════════════════════════════════════════ -->
+  <dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
+    <div class="lightbox__panel">
+      <div class="lightbox__top">
+        <span class="lightbox__count"><span id="lightboxCurrent">01</span> <i>/</i> <span id="lightboxTotal">12</span></span>
+        <button class="round-btn round-btn--glass lightbox__close" id="lightboxClose" type="button" aria-label="Close photo viewer">
+          <svg class="icon"><use href="#i-close"/></svg>
+        </button>
+      </div>
+      <div class="lightbox__stage" id="lightboxStage">
+        <img id="lightboxImg" src="photos/us1.jpg" alt="" draggable="false">
+      </div>
+      <div class="lightbox__bottom">
+        <button class="round-btn round-btn--glass" id="lightboxPrev" type="button" aria-label="Previous photo"><svg class="icon"><use href="#i-arrow-left"/></svg></button>
+        <p class="lightbox__caption" id="lightboxCaption">Te amo.</p>
+        <button class="round-btn round-btn--glass" id="lightboxNext" type="button" aria-label="Next photo"><svg class="icon"><use href="#i-arrow-right"/></svg></button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ═══════════════════════════════════════════════════════════════
+       TULIP NOTE BOTTOM SHEET
+       ═══════════════════════════════════════════════════════════════ -->
+  <dialog class="sheet" id="noteSheet" aria-labelledby="sheetTitle">
+    <div class="sheet__panel" id="sheetPanel">
+      <button class="sheet__grab" id="sheetGrab" type="button" aria-label="Drag down or tap to close">
+        <span></span>
+      </button>
+      <button class="round-btn sheet__close" id="sheetClose" type="button" aria-label="Close note">
+        <svg class="icon"><use href="#i-close"/></svg>
+      </button>
+      <div class="sheet__flower" aria-hidden="true">
+        <svg viewBox="0 0 120 200"><use href="#tulip-art" style="--tulip-left:#ff9fc4;--tulip-right:#ffb5d2;--tulip-front:#ffd7e7;--tulip-back:#ec6f9d"/></svg>
+      </div>
+      <p class="sheet__eyebrow" id="sheetEyebrow"></p>
+      <h2 class="sheet__title" id="sheetTitle"></h2>
+      <p class="sheet__byline" id="sheetByline" hidden></p>
+      <p class="sheet__body" id="sheetBody"></p>
+
+      <!-- Song player: shown for tulip notes that are songs -->
+      <div class="song" id="sheetSong" hidden>
+        <div class="song__card" id="songCard">
+          <div class="song__lyrics" id="songLyrics" aria-label="Song lyrics"></div>
+          <span class="song__progress" aria-hidden="true"><span id="songProgressFill"></span></span>
+        </div>
+        <div class="song__controls">
+          <span class="song__time" id="songElapsed">0:00</span>
+          <button class="song__side" id="songStop" type="button" aria-label="Stop the song" title="Stop the song">
+            <svg class="icon" aria-hidden="true"><use href="#i-stop"/></svg>
+          </button>
+          <button class="song__play" id="songToggle" type="button" aria-label="Pause the song" title="Pause the song">
+            <svg class="icon icon--fill" aria-hidden="true"><use href="#i-pause"/></svg>
+          </button>
+          <button class="song__side" id="songReplay" type="button" aria-label="Play the song from the beginning" title="Play the song from the beginning">
+            <svg class="icon" aria-hidden="true"><use href="#i-replay"/></svg>
+          </button>
+          <span class="song__time" id="songTotal">0:00</span>
+        </div>
+      </div>
+
+      <p class="sheet__sign">always yours, <span>Keuris</span></p>
+    </div>
+    <audio id="tulipAudio" preload="metadata"></audio>
+  </dialog>
+
+  <canvas class="confetti" id="confetti" aria-hidden="true"></canvas>
+
+  <script src="js/songs.js?v=4" defer></script>
+  <script src="js/app.js?v=4" defer></script>
+</body>
+</html>

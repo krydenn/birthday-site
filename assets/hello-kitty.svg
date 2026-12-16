@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 300" role="img" aria-labelledby="kittyTitle kittyDesc">
+  <title id="kittyTitle">Hello Kitty fan art</title>
+  <desc id="kittyDesc">An original pink-dress Hello Kitty illustration holding a little heart.</desc>
+  <defs>
+    <linearGradient id="kittyDress" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffa9c9"/>
+      <stop offset="1" stop-color="#f66c9d"/>
+    </linearGradient>
+    <linearGradient id="kittyBow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffa3c3"/>
+      <stop offset="1" stop-color="#ef4b83"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ground shadow -->
+  <ellipse cx="110" cy="281" rx="57" ry="8" fill="#6d3550" opacity=".16"/>
+
+  <!-- body -->
+  <g stroke="#4c2d3b" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="86" cy="268" rx="20" ry="11" fill="#fffdfb" transform="rotate(-5 86 268)"/>
+    <ellipse cx="134" cy="268" rx="20" ry="11" fill="#fffdfb" transform="rotate(5 134 268)"/>
+    <path d="M85 110 C77 134 68 174 63 218 C61 236 72 250 90 250 L130 250 C148 250 159 236 157 218 C152 174 143 134 135 110 Z" fill="url(#kittyDress)"/>
+    <path d="M66 231 C84 241 136 241 154 231 L157 239 C137 252 83 252 63 239 Z" fill="#fffdfb"/>
+    <path d="M94 142 C90 172 86 208 82 243" fill="none" stroke="#dd4f84" stroke-width="2.5" opacity=".3"/>
+    <path d="M126 142 C130 172 134 208 138 243" fill="none" stroke="#dd4f84" stroke-width="2.5" opacity=".3"/>
+  </g>
+
+  <!-- little heart on her dress -->
+  <path d="M110 189 C108 184 96 178 96 168 C96 160 107 158 110 166 C113 158 124 160 124 168 C124 178 112 184 110 189 Z" fill="#fffdfb" opacity=".95"/>
+
+  <!-- arms -->
+  <g fill="#fffdfb" stroke="#4c2d3b" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M86 116 C70 122 59 142 54 162 C50 176 56 186 66 184 C77 181 78 166 86 150 C91 139 98 128 103 121 Z"/>
+    <path d="M86 116 C70 122 59 142 54 162 C50 176 56 186 66 184 C77 181 78 166 86 150 C91 139 98 128 103 121 Z" transform="translate(220 0) scale(-1 1)"/>
+  </g>
+
+  <!-- collar -->
+  <g fill="#fffdfb" stroke="#4c2d3b" stroke-width="4" stroke-linejoin="round">
+    <path d="M88 111 Q98 127 110 121 Q101 138 85 131 Q83 120 88 111 Z"/>
+    <path d="M132 111 Q122 127 110 121 Q119 138 135 131 Q137 120 132 111 Z"/>
+  </g>
+  <circle cx="110" cy="129" r="3.6" fill="#ff7fae" stroke="#4c2d3b" stroke-width="2.5"/>
+
+  <!-- head (same artwork as the inline #kitty-head symbol used on the page) -->
+  <g transform="translate(36 8) scale(.74)">
+    <path d="M43 63 C34 48 35 27 42 16 C50 9 74 27 89 45 Z" fill="#fffdfb" stroke="#4c2d3b" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M157 63 C166 48 165 27 158 16 C150 9 126 27 111 45 Z" fill="#fffdfb" stroke="#4c2d3b" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M49 50 C45 42 46 34 48 28 C55 27 65 36 74 44 Z" fill="#ffd1df" opacity=".8"/>
+    <path d="M151 50 C155 42 154 34 152 28 C145 27 135 36 126 44 Z" fill="#ffd1df" opacity=".8"/>
+    <ellipse cx="100" cy="86" rx="65" ry="55" fill="#fffdfb" stroke="#4c2d3b" stroke-width="4.5"/>
+    <g fill="none" stroke="#4c2d3b" stroke-width="3.4" stroke-linecap="round">
+      <path d="M56 74 L27 65"/>
+      <path d="M52 86 L22 85"/>
+      <path d="M56 97 L28 106"/>
+      <path d="M144 74 L173 65"/>
+      <path d="M148 86 L178 85"/>
+      <path d="M144 97 L172 106"/>
+    </g>
+    <ellipse cx="57" cy="102" rx="11" ry="6.5" fill="#ffbfd3" opacity=".75"/>
+    <ellipse cx="143" cy="102" rx="11" ry="6.5" fill="#ffbfd3" opacity=".75"/>
+    <ellipse cx="78" cy="87" rx="5.5" ry="9" fill="#3b2632"/>
+    <ellipse cx="122" cy="87" rx="5.5" ry="9" fill="#3b2632"/>
+    <circle cx="80" cy="83.5" r="1.7" fill="#fff" opacity=".9"/>
+    <circle cx="124" cy="83.5" r="1.7" fill="#fff" opacity=".9"/>
+    <ellipse cx="100" cy="99" rx="6.5" ry="4.7" fill="#ffcf63" stroke="#4c2d3b" stroke-width="2.4"/>
+    <g transform="translate(143 42) rotate(8)">
+      <path d="M-7 1 C-20 -13 -27 -17 -37 -18 C-43 -7 -41 8 -33 18 C-23 18 -14 11 -5 5 Z" fill="url(#kittyBow)" stroke="#bd2f61" stroke-width="3.5" stroke-linejoin="round"/>
+      <path d="M7 1 C20 -13 27 -17 37 -18 C43 -7 41 8 33 18 C23 18 14 11 5 5 Z" fill="url(#kittyBow)" stroke="#bd2f61" stroke-width="3.5" stroke-linejoin="round"/>
+      <path d="M-17 -4 C-22 -6 -27 -9 -31 -11" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".35"/>
+      <path d="M17 -4 C22 -6 27 -9 31 -11" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".35"/>
+      <circle cx="0" cy="2" r="8.5" fill="#ff8ab5" stroke="#bd2f61" stroke-width="3.5"/>
+      <circle cx="-2.5" cy="-1" r="2.5" fill="#fff" opacity=".45"/>
+    </g>
+  </g>
+</svg>
